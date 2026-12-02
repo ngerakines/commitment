@@ -18,11 +18,11 @@ git config --global alias.yolo '!git commit -m "$(curl -s https://whatthecommit.
 
 Or use one of the following VSCode Extensions:
 
-- [WhatTheCommit](https://marketplace.visualstudio.com/items?itemName=Gaardsholt.vscode-whatthecommit) 
+- [WhatTheCommit](https://marketplace.visualstudio.com/items?itemName=Gaardsholt.vscode-whatthecommit)
 - [yoloCommit](https://marketplace.visualstudio.com/items?itemName=JohnStilia.yolocommit)
 
 # License
 
-Copyright (c) 2010-2024 Nick Gerakines <nick@gerakines.net>
+Copyright (c) 2010-2026 Nick Gerakines <nick@gerakines.net>
 
 This project and its contents are open source under the MIT license.
