@@ -23,6 +23,6 @@ Or use one of the following VSCode Extensions:
 
 # License
 
-Copyright (c) 2010-2024 Nick Gerakines <nick@gerakines.net>
+Copyright (c) 2010-2026 Nick Gerakines <nick@gerakines.net>
 
 This project and its contents are open source under the MIT license.
