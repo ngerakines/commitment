@@ -16,7 +16,7 @@ Commitment also provides https://whatthecommit.com/index.txt which provides plai
 git config --global alias.yolo '!git commit -m "$(curl -s https://whatthecommit.com/index.txt)"'
 ```
 
-Or use the [WhatTheCommit](https://marketplace.visualstudio.com/items?itemName=Gaardsholt.vscode-whatthecommit) VSCode Extensions
+Or use the [WhatTheCommit](https://marketplace.visualstudio.com/items?itemName=Gaardsholt.vscode-whatthecommit) VSCode Extension.
 
 # License
 
